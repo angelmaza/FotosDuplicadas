@@ -4,7 +4,7 @@ Aplicación de escritorio para Windows que busca fotos repetidas en una o varias
 
 ## Descargar
 
-[**Descargar FotosRepetidas.exe**](https://github.com/angelmaza/FotosDuplicadas/releases/latest/download/FotosRepetidas.exe)
+[**Descargar FotosRepetidas.exe**](https://github.com/angelmaza/FotosDuplicadas/raw/main/FotosRepetidas.exe)
 
 No necesita instalación. El ejecutable no está firmado, así que Windows puede mostrar un aviso de SmartScreen la primera vez.
 
