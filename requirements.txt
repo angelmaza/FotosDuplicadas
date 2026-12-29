@@ -1,0 +1,3 @@
+Pillow>=10
+pillow-heif
+Send2Trash>=1.8
